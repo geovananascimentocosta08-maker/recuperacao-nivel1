@@ -1,2 +1,3 @@
 # recuperacao-nivel1
-Meu nome é Geovana, sou aluna do PROA.
+Geovana Nascimento Costa, turma 23 manhã.
+Ao fim da recuperação, pretendo aplicar meus conhecimentos adquiridos no curso de desenvolvedora Front-End, em projetos relevantes.
