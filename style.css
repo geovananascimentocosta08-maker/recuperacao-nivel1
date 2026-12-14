@@ -1,0 +1,51 @@
+
+/* Lição 4: estilizar página */
+
+/* Body: a página inteira */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F5F5F5;
+    color: black;
+    margin: 0;
+}
+
+/* Header: cabeçalho */
+header {
+    background-color: #E7BFE9;
+    color: white;
+    padding: 24px;
+    text-align: center;
+}
+
+.card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10%;
+}
+
+
+/* Card: o ponto indica uma classe */
+.card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+.objetivos {
+    background-color: #E7BFE9;
+    text-align: center;
+    color: #663366;
+}
+
+/* Links */
+a {
+    color: #3d3bf3;
+}
+
+a:hover {
+    color: #290029;
+}
